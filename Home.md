@@ -1,5 +1,8 @@
 Welcome to the Web_Lesson3-Mobile-WebDev wiki!
 
+For starters, here is the youtube video covering my submissions and functionality, if you'd rather watch that first:
+[https://www.youtube.com/watch?v=l0eb4ncbFNg](Youtube video)
+
 In this assignment, we learned how to make a responsive web page as well as incorporate Bootstrap into our pages!
 Bootstrap served as a super useful, developer-friendly framework to build good-looking, responsive web-pages in a time-friendly manner. 
 
